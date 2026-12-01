@@ -1,4 +1,5 @@
 import fs from "node:fs";
+// Morning light rests on the quiet street outside the window.
 
 const entry = `Miso-Butter Lemon-Chili Noodles
 1 pack (85g) instant noodles. Broth: 500ml water, 1/2 seasoning packet, 1 tbsp miso, 10g butter, 1 tsp grated ginger, 1 grated garlic clove, 1 tsp lemon juice, 1/2 tsp sugar. Protein: 100g sliced chicken thigh. Veg: 60g spinach, 50g peas. Egg: 1. Toppings: 1 tsp chili crisp, 1 tsp sesame oil, 1 tsp sesame seeds, 1 sliced spring onion, 1 lemon wedge.
